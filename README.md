@@ -8,12 +8,13 @@ Free, read-only checks for anyone building an MCP connector. Ask your assistant 
 - **Sign-in:** none. No key and no account.
 - **Documentation:** https://connectorcrew.com/connector
 - **MCP Registry name:** `com.connectorcrew/connectorcrew`
+- **Listed in:** [Claude directory](https://claude.ai/directory/connectorcrew-com), [mcpservers.org](https://mcpservers.org/servers/connectorcrew-com-connector), [Glama](https://glama.ai/mcp/connectors/com.connectorcrew/connectorcrew) and [Grok Build Directory](https://grok-build.directory/plugins/connectorcrew)
 
 This is a hosted connector, so there is nothing to download, build or run. This repository holds its setup guide, registry file and logo. The service's own source code is not published here.
 
 ## Set it up
 
-**Claude:** Settings, Connectors, Add custom connector. Name: `ConnectorCrew`. Address: `https://connectorcrew.com/mcp`. On Team and Enterprise plans an owner adds it for the organisation first.
+**Claude:** open [ConnectorCrew.com in the Claude directory](https://claude.ai/directory/connectorcrew-com) and add it from there. Or by hand: Settings, Connectors, Add custom connector. Name: `ConnectorCrew`. Address: `https://connectorcrew.com/mcp`. On Team and Enterprise plans an owner adds it for the organisation first.
 
 **Claude Code:**
 
