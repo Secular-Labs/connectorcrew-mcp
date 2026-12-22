@@ -1,0 +1,10 @@
+{
+  "name": "connectorcrew",
+  "version": "1.0.0",
+  "description": "Free, read-only checks for MCP connectors: Claude, ChatGPT and Microsoft Copilot directory rules, the MCP protocol, sign-in, security basics and tool descriptions.",
+  "mcpServers": {
+    "connectorcrew": {
+      "httpUrl": "https://connectorcrew.com/mcp"
+    }
+  }
+}
