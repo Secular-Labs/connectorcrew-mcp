@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "connectorcrew",
+  "displayName": "ConnectorCrew",
+  "version": "1.0.0",
+  "description": "Free, read-only checks for MCP connectors against the Claude, ChatGPT and Microsoft Copilot directory rules, the MCP protocol and security basics.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check https://mcp.example.com/mcp against the Claude and ChatGPT directory rules.",
+    "Grade the tool descriptions of the connector at https://mcp.example.com/mcp and tell me what to fix first.",
+    "What does each MCP directory ask for before it lists a connector?"
+  ],
+  "author": {
+    "name": "Secular Labs",
+    "url": "https://connectorcrew.com"
+  },
+  "homepage": "https://connectorcrew.com/connector",
+  "repository": "https://github.com/Secular-Labs/connectorcrew-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "mcp-server", "connectors", "claude", "chatgpt", "copilot", "developer-tools"]
+}

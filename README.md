@@ -62,7 +62,13 @@ claude mcp add --transport http connectorcrew https://connectorcrew.com/mcp
 }
 ```
 
-**Gemini CLI:** `settings.json`
+**Gemini CLI:** install it as an extension
+
+```bash
+gemini extensions install https://github.com/Secular-Labs/connectorcrew-mcp
+```
+
+or add it by hand to `settings.json`
 
 ```json
 {
@@ -72,6 +78,12 @@ claude mcp add --transport http connectorcrew https://connectorcrew.com/mcp
     }
   }
 }
+```
+
+**Google Antigravity:** install it as a plugin
+
+```bash
+agy plugin install https://github.com/Secular-Labs/connectorcrew-mcp
 ```
 
 **Codex:** `~/.codex/config.toml`
